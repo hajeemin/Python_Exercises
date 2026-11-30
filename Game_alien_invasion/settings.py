@@ -25,8 +25,8 @@ class Settings:
         self.fleet_direction = 1
 
 
-    def _fire_bullet(self):
-        """새 탄환을 만들어 탄환 그룹에 추가"""
-        if len(self.bullets) < self.settings.bullets_allowed:
-            new_bullet = Bullet(self)
-            self.bullets.add(new_bullet)
+    # def _fire_bullet(self):
+    #     """새 탄환을 만들어 탄환 그룹에 추가"""
+    #     if len(self.bullets) < self.settings.bullets_allowed:
+    #         new_bullet = Bullet(self)
+    #         self.bullets.add(new_bullet)

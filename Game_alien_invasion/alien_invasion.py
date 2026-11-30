@@ -72,9 +72,11 @@ class AlienInvasion:
                           self.ship.moving_left = False
 
     def _fire_bullet(self):
-          """새 탄환을 만들어 탄환 그룹에 추가"""
-          new_bullet = Bullet(self)
-          self.bullets.add(new_bullet)
+        """새 탄환을 만들어 탄환 그룹에 추가"""
+        if len(self.bullets) < self.settings.bullets_allowed:
+            new_bullet = Bullet(self)
+            self.bullets.add(new_bullet)
+
 
     def _update_bullets(self):
           """탄환 위치를 업데이트하고 사라진 탄환을 제거"""
